@@ -1,4 +1,6 @@
-﻿import 'dotenv/config';
+import { fetchSideswipeShop, buildShopEmbed, startDailyShopLoop } from './sideswipeShop.js';
+
+import 'dotenv/config';
 import { Client, Collection, GatewayIntentBits } from 'discord.js';
 import { REST } from '@discordjs/rest';
 import express from 'express';
